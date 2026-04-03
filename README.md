@@ -1,14 +1,43 @@
+<div align="center">
+
 # SparkAi Animated Login
 
-A Vue 3 animated characters login page component. Four colorful characters react to mouse movement, input focus, password visibility, and login errors — all built with pure CSS + Vue reactivity, zero external animation libraries.
+A Vue 3 animated login page — four colorful characters react to mouse movement, focus, password visibility, and login errors. Pure CSS + Vue reactivity, no animation libraries.
 
-[中文](#中文说明) | [English](#english)
+<p align="center">
+  <a href="./docs/i18n/README.zh_CN.md">简体中文</a> |
+  <a href="./docs/i18n/README.zh_TW.md">繁體中文</a> |
+  English
+</p>
 
----
+<p align="center">
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/github/license/nosqlnull/sparkai-animated-login?color=brightgreen" alt="License AGPL-3.0">
+  </a>
+  <a href="https://github.com/nosqlnull/sparkai-animated-login/releases/latest">
+    <img src="https://img.shields.io/github/v/release/nosqlnull/sparkai-animated-login?color=brightgreen&include_prereleases" alt="Release">
+  </a>
+</p>
 
-## English
+<p align="center">
+  <a href="https://github.com/nosqlnull/sparkai-animated-login"><strong>开源地址 · Repository</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://ai.sparkaigf.com/"><strong>演示预览 · Live demo</strong></a>
+</p>
 
-### Quick Start
+<p align="center">
+  <a href="#readme-quick-start">Quick Start</a> •
+  <a href="#readme-features">Features</a> •
+  <a href="#readme-component-api">Component API</a> •
+  <a href="#readme-tech-stack">Tech Stack</a> •
+  <a href="#readme-license">License</a> •
+  <a href="#readme-star-history">Star History</a>
+</p>
+
+<!-- TOC anchors: stable ids readme-* (language-neutral) for reliable jumps on GitHub. -->
+</div>
+
+<h2 id="readme-quick-start">Quick Start</h2>
 
 ```bash
 # Clone the repository
@@ -24,7 +53,9 @@ pnpm dev
 
 Open `http://localhost:5173` in your browser.
 
-### Features
+**Quick links:** [开源地址 / Repository](https://github.com/nosqlnull/sparkai-animated-login) · [演示预览 / Demo](https://ai.sparkaigf.com/)
+
+<h2 id="readme-features">Features</h2>
 
 - **4 Animated Characters** — Purple (with pixel sunglasses), Black (with blush), Orange (squash & stretch), Yellow
 - **Mouse Tracking** — All characters follow your cursor with eyes, body skew, and sunglasses tilt
@@ -36,7 +67,7 @@ Open `http://localhost:5173` in your browser.
 - **i18n** — Built-in Chinese / English dual language support
 - **Zero Dependencies** — Pure CSS shapes, no SVG files or animation libraries
 
-### Component API
+<h2 id="readme-component-api">Component API</h2>
 
 ```vue
 <AnimatedCharacters
@@ -49,7 +80,7 @@ Open `http://localhost:5173` in your browser.
 />
 ```
 
-#### Props
+### Props
 
 | Prop | Type | Default | Description |
 |------|------|---------|-------------|
@@ -60,7 +91,7 @@ Open `http://localhost:5173` in your browser.
 | `isLoginError` | `boolean` | `false` | Whether to show error state |
 | `isTyping` | `boolean` | `false` | Whether user is actively typing |
 
-#### CharacterConfig
+### CharacterConfig
 
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
@@ -81,60 +112,23 @@ Open `http://localhost:5173` in your browser.
 | `peekMinInterval` | `number` | `2000` | Purple peek min interval (ms) |
 | `peekRandomRange` | `number` | `3000` | Purple peek random range (ms) |
 
-### Tech Stack
+<h2 id="readme-tech-stack">Tech Stack</h2>
 
 - Vue 3 + Composition API
 - TypeScript
 - Vite
 - vue-i18n
 
-### License
+<h2 id="readme-license">License</h2>
 
-AGPL-3.0 — see [LICENSE](./LICENSE) for details.
+This project is licensed under the [GNU Affero General Public License v3.0 (AGPLv3)](./LICENSE).
 
----
+If your organization’s policy does not permit the use of AGPLv3-licensed software, or you wish to avoid AGPLv3 open-source obligations, please contact: [evenkepler@gmail.com](mailto:evenkepler@gmail.com)
 
-## 中文说明
+<h2 id="readme-star-history">Star History</h2>
 
-### 快速开始
+<div align="center">
 
-```bash
-# 克隆仓库
-git clone https://github.com/nosqlnull/sparkai-animated-login.git
-cd sparkai-animated-login
+[![Star History Chart](https://api.star-history.com/svg?repos=nosqlnull/sparkai-animated-login&type=Date)](https://star-history.com/#nosqlnull/sparkai-animated-login&Date)
 
-# 安装依赖
-pnpm install
-
-# 启动开发服务器
-pnpm dev
-```
-
-打开浏览器访问 `http://localhost:5173`。
-
-### 特性
-
-- **4 个动画角色** — 紫色（像素墨镜）、黑色（腮红）、橙色（弹性形变）、黄色
-- **鼠标跟踪** — 所有角色的眼睛、身体倾斜、墨镜角度跟随鼠标移动
-- **输入框聚焦反应** — 聚焦邮箱时角色倾斜看向表单；聚焦密码时角色遮眼
-- **密码显示** — 密码可见时紫色角色会偷偷瞄一眼
-- **登录错误状态** — 所有角色展示紧张表情（悲伤的嘴巴、担心的眼睛、形状扭曲）
-- **眨眼** — 每个角色独立的随机自然眨眼
-- **可配置** — 颜色、大小、灵敏度、动画时间等均可通过 props 调节
-- **国际化** — 内置中文/英文双语支持
-- **零依赖** — 纯 CSS 图形，无 SVG 文件或动画库
-
-### 组件 API
-
-参见上方英文部分的 Props 和 CharacterConfig 表格。
-
-### 技术栈
-
-- Vue 3 + Composition API
-- TypeScript
-- Vite
-- vue-i18n
-
-### 许可证
-
-AGPL-3.0 — 详见 [LICENSE](./LICENSE)。
+</div>
